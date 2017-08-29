@@ -1,6 +1,7 @@
-It all began at CCCamp15 at Ziegeleipark Mildenberg. 
+It all began at [Chaos Communication Camp 2015](https://events.ccc.de/camp/2015/wiki/Main_Page) at [Ziegeleipark Mildenberg](http://www.ziegeleipark.de). Since the end of 19th century the place was used to produce bricks until 1991. The place is now an industry museum and informs tourists about the „Zehdenicker Ziegeltradition“.
 
-– describe the place
-– describe the train
-– describe the things people did with the train
-– add links
+For the transport of the bricks several field trains were used. Most of the tracks, engines and carriages are still kept in good shape. Tourists can explore the terrain while sitting in an original „Tonlorenbahn“. 
+
+During [Chaos Communication Camp 2015](https://events.ccc.de/camp/2015/wiki/Main_Page) the trains were also in use. But it not only transported people around the terrain, it was also decorated. Some camp guests installed a bar and a ball pit on the train. The engine got decorated with golden first aid blankets, flowers and other green stuff. The train – now called [Trainquilizer – also got its own twitter account](https://twitter.com/trainquilizer). 
+
+Over a year went by until on some late evening the idea was born: it would be awesome to have a model version of that field train displayed at [33C3](http://stenoknight.com/wiki/ChaosCommunicationCongress2016_33c3). A time of intense reasearch and work began.
