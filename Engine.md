@@ -11,3 +11,63 @@ The first step consisted of gathering as much information about the orginal loco
 ![3D model of the engine facing back right](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/CAD_03_kl.png)
 
 Not everything worked out as planned and I couldn’t use the laser sinter machine to fabricate the parts, at least not in December. Without having any time to redesign some of the parts I decided to print the parts using FDM on the Witbox at [Metalab](https://metalab.at/). That worked quite well for some of them while others caused a lot of problems with the support structures as you can see in the pictures below. Another problem was the printing time of more than 35h in total for all the parts which is a lot more than the over night build job un the laser sinter machine would have taken. because of the long printing time I already started manufacturing the first parts even before the whole locomotive was done as a CAD model. If you look at the built quality of the Witbox produced parts, you will see that the printer probably is in need of a bigger service (I probably need something to do anyway ;).
+
+![3D printed engine part still on the printbed of the Witbox](https://i2.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_02_kl.jpg)
+![3D printed part of the engine still on the printbed of the Witbox](https://i2.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_03_kl.jpg)
+![post processing of a 3D printed part of the engine](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_04_kl.jpg)
+![3D printed bench part of the engine](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_05_kl.jpg)
+![3D printed bench part of the engine after post processing](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_06_kl.jpg)
+![3D printed engine cover](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_07_kl.jpg)
+![3D printed part of the engine](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_08_kl.jpg)
+![3D printed part of the engine](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_09_kl.jpg)
+
+Even the laser cutter was used for this project and delivered a (little thick for that scale) acrylic headlight glass with engraved structure.
+
+![acrylic headlight glass with 1-cent-coin for scale](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_10_kl.jpg)
+
+Another component that I didn’t mention so far is the frame. At the original locomotive it consists of steel sheets (with a thickness of 20 and 25mm) welded together. For the model I settled on a frame soldered together from brass sheets. Firstly because I wanted the locomotive to have enough weight to pull 2 wagons and secondly 3D printing such big flat pieces didn’t look very promising to me after the laser sinter option was gone. So I ordered all sheets and 2 angle profiles cut to size and got them with 2mm on top of each dimension which I had to file down by hand. I made my life a lot easier with the angle profiles by using the mill to give them their final shape. The sheets also needed some holes drilled for mounting the 3D printed parts and after that I was left with some shiny, finished sheets.
+
+![constructing sheets of the metal frame of the engine](https://i2.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_12_kl.jpg)
+![metal parts for the frame of the engine](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_14_kl.jpg)
+
+Soldering the frame turned out to be a lot easier than I expected it to be. I started with precisely positioning the sheets with a little weight on top so nothing could move. Then I took the hot air gun and heated everything up and applied lots of solder until the gaps were nicely filled. The first subassembly was the floor panel consisting of 2 lenghtwise sheets on the sides and 2 bigger ones at the front and back.
+
+![metal parts for the frame of the engine with hammer to pin them down](https://i2.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_15_kl.jpg)
+
+Then I prepared the side assemblies with a lengthwise sheet and 2 gusset sheets each.
+
+![side assemblies of the metal frame](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_16_kl.jpg)
+
+With the remaining sheets and the angle profiles I then put everything together.
+
+![completed metal frame](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_17_kl.jpg)
+
+The finished frame looks quite usable and just needed a bit of cleanup.
+
+![completed metal frame after cleanup upside down](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_18_kl.jpg)
+![completed metal frame after cleanup](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_19_kl.jpg)
+
+While I was working with the hot air gun I quickly fixed the 2 ballast bumpers which came a bit warped out of the 3D printer.
+
+![wobbly ballast bumpers out of the 3D printer](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_20_kl.jpg)
+![ballast bumpers after fixing with hot air gun](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_21_kl.jpg)
+
+Now I had all the parts together and all it took was some hours of filing and sanding to get them ready for painting.
+
+![parts before assembly](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_22_kl.jpg)
+
+But before I could start with that I had to glue the bars (made from welding wire) to the engine cover because the 3D printed ones didn’t survive the support removal procedure. While I had the 2K glue open I also glued the axle bearings to the frame.
+
+![axle bearings glued to the frame](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_23_kl.jpg)
+
+After the glue had hardened I could finally prepare for painting. Which was quite easy. All it took was placing some tape over all contact surfaces for glueing and find a cosy spot in the workshop.
+
+![parts prepaired for painting](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_24_kl.jpg)
+
+Finally I could start with the primer or precisely filler. The first pieces were the big ones like the frame and the engine cover which all got a thick layer. But unfortunately before I was done with all parts the spray can started to clog up, how on earth is that even possible? That was on the evening of 23rd of December in a quite remote piece of Lower Austria!
+
+![part with primer applied](https://i2.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_25_kl.jpg)
+![part with primer applied](https://i2.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_26_kl.jpg)
+
+Luckily car accessory stores are also open on the 24th so I could get my hands on another spray can of filler to finish all parts and cover everything with a second layer. At some spots this caused some weird optical effects but without any chemical reactions.
+
