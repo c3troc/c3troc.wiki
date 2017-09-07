@@ -71,3 +71,48 @@ Finally I could start with the primer or precisely filler. The first pieces were
 
 Luckily car accessory stores are also open on the 24th so I could get my hands on another spray can of filler to finish all parts and cover everything with a second layer. At some spots this caused some weird optical effects but without any chemical reactions.
 
+![bumper parts with primer applied](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_27_kl.jpg)
+
+Thanks to the thick layers of filler the surface of the parts got a little better. I still wasn’t that happy with the result …
+
+![engine body with filler applied](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_29_kl.jpg)
+![steering wheel with filler applied](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_30_kl.jpg)
+
+After I had all parts of the locomotive (and some for another project, more about that another time) primed …
+
+![all the parts primed](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_31_kl.jpg)
+
+… I could finally start with the base color on the early afternoon of 24th of December. Considering the pictures of the 2015 camp Eva identified Tamiya TS-46 Light Sand as the most suitable color which I applied in 2 thick layers (not by choice, I’m simply unable to work with the Tamiya cans…) over the engine cover and the seat.
+
+![engine cover covered in sand paint](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_32_kl.jpg)
+![back part painted](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_33_kl.jpg)
+
+Just to make sure nothing weird happens I let this cocktail of chemicals some time to dry and continued on the forenoon of the 25th of December with the final painting steps. First a small amount of Tamiya tape was applied …
+
+![parts covered with masking tape](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_34_kl.jpg)
+
+… before I could start with my airbrush. I used thinned Tamiya X-18 Semigloss Black of which I underestimated the amount needed and with the exact last drop I managed to get the second layer done on all parts.
+
+![sides of the engine base airbrushed in black](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_35_kl.jpg)
+![engine base airbrushed in shiny jet black](https://i2.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_36_kl.jpg)
+![engine body now in two colors](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_39_kl.jpg)
+![engine back part now in two colors](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_40_kl.jpg)
+
+The engine and the exhaust then got 2 layers of Tamiya XF-1 Flat Black before I could clean everything and put the airbrush away.
+
+![engine part colored black](https://i0.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_41_kl.jpg)
+
+The remaining paintjob was finished in the evening of the same day by hand. After I had the whole locomotive assembled I got tempted to even do some wheatering. Which I realized as some hefty traces of wear by drybrushing with Tamiya XF-16 Flat Aluminium.
+
+![finished work facing front left](https://i1.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_42_kl.jpg)
+![finished work facing back right](https://i2.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_43_kl.jpg)
+
+The last finishing touches were done on 33c3, starting with the flower box and the sign „The Difference Engine“ at the front. We then added the wagons (ball pit and bar wagon) which were built by Eva with incredible attention to detail. After I switched the power supply of the locomotive from an adjustable source to a 5V fixed voltage supply I could add light to the locomotive. During congress I managed to get the Fairy Dust, the 7m high rocket of the CCC, printed as a model which was then also added to the model train.
+
+![3D printed fairy dust rocket with the moving engine in the back](https://i2.wp.com/logbuch.lima-city.de/blog/20170105_33c3_zug/lok_44_kl.jpg)
+
+From a modellers perspective I am not completely happy with the locomotive. The surface of the 3D printed parts is still quite uneven with visible layers despite really long filing and sanding. Using PLA as a build material didn’t really really help with this issue because it turned out to be rather brittle and hard to sand and file. Also the details didn’t come out that well because of the selected manufacturing process. At some points during the design process I had to make assumptions about the details due to a lack of usable pictures, like at the engine and the ballast bumpers.
+There will be an entry in the gallery with better and more pictures soon. Also I will put everything on Thingiverse once I find the time to clean up the CAD model.
+Despite my personal flaws the train was received really well at 33c3 as you can see on its Twitter stream [@c3troc](https://twitter.com/c3troc). Also the project was mentioned in an article on [Futurezone](https://futurezone.at/games/hebocon-roboter-kampf-fuer-bastler/238.218.552) and [Vice Motherboard][1]. At this point I want to make clear that I don’t agree with beeing called a „pale, white nerd“. :P
+
+[1]: http://motherboard.vice.com/de/read/33c3--hacker-zeigen-ihre-gadgets
