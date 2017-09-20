@@ -1,8 +1,6 @@
 The cars are based on this model by Piko: G 2er Set Rungenwagen D&RGW (no longer available at the Piko store). 
 
-![opening the Piko delivery][3]
-![the Piko cars still wrapped][4]
-![Piko box opened][5]
+
 
 ![welding rods in different sizes][2]
 
