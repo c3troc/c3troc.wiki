@@ -1,11 +1,12 @@
 The cars are based on this model by Piko: G 2er Set Rungenwagen D&RGW (no longer available at the Piko store). 
 
-
-
-![welding rods in different sizes][2]
+![opening the Piko delivery][3]
+![the Piko cars still wrapped][4]
+![Piko box opened][5]
 
 For the upper part of the cars we built a construction based on welding rods that were cut into the right size, bent (for the roof part) and then connected with hot glue. This solution is not very elegant but fortunately the red roof construction hides it when the cars are fully assembled. 
 
+![welding rods in different sizes][2]
 ![metal parts before assembly lying on green carpet][8]
 ![car during assembly][9]
 
