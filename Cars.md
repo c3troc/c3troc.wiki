@@ -24,8 +24,8 @@ For the ball pit I even thought about using bubble gum as balls as the wooden pe
 
 [1]: https://dosenkiwi.at/bahn_images/Building/IMG_3418.jpg
 [2]: https://dosenkiwi.at/bahn_images/Building/IMG_3435.jpg
-[3]: https://dosenkiwi.at/bahn_images/Building/IMG_3482.jpg
-[4]: https://dosenkiwi.at/bahn_images/Building/IMG_3483.jpg
+[3]: https://dosenkiwi.at/bahn_images/Building/IMG_3482r.jpg
+[4]: https://dosenkiwi.at/bahn_images/Building/IMG_3483r.jpg
 [5]: https://dosenkiwi.at/bahn_images/Building/IMG_3484.jpg
 [6]: https://dosenkiwi.at/bahn_images/Building/IMG_3486.jpg
 [7]: https://dosenkiwi.at/bahn_images/Building/IMG_3487.jpg
