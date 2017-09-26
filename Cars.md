@@ -22,6 +22,8 @@ The fence was built of little rods that are normally used for holding ice. But y
 
 For the ball pit I even thought about using bubble gum as balls as the wooden pearls turned out to be very expensive.
 
+![building the illumination for the cars][11]
+
 [1]: https://dosenkiwi.at/bahn_images/Building/IMG_3418.jpg
 [2]: https://dosenkiwi.at/bahn_images/Building/IMG_3435.jpg
 [3]: https://dosenkiwi.at/bahn_images/Building/IMG_3482r.jpg
@@ -32,3 +34,4 @@ For the ball pit I even thought about using bubble gum as balls as the wooden pe
 [8]: https://dosenkiwi.at/bahn_images/Building/IMG_3494.jpg
 [9]: https://dosenkiwi.at/bahn_images/Building/IMG_3502.jpg
 [10]: https://dosenkiwi.at/bahn_images/Building/IMG_3504.jpg
+[11]: https://dosenkiwi.at/bahn_images/IMG_8982.jpg
