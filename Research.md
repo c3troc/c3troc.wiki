@@ -20,6 +20,7 @@ We spent some time to find the matching parts for the cars and engine. For the e
 While we were still waiting for the delivery of the car and engine parts we spent lots of time on planning the decoration. For the flower pot at the front of the engine we built some pearl flowers according to [this tutorial][7].
 
 ![3D printed vase with pearl flowers][6]
+![3D printed flower box with pearl flowers for the engine front][16]
 
 The Witbox at Metalab was used to print some very small mugs, bottles and glasses for the bar waggon. 
 
@@ -51,3 +52,4 @@ Some of the tracks and the power transformer to connect the tracks to the power 
 [13]: https://dosenkiwi.at/bahn_images/Building/IMG_3490.jpg
 [14]: https://dosenkiwi.at/bahn_images/Building/IMG_3497.jpg
 [15]: https://dosenkiwi.at/bahn_images/Building/IMG_3498.jpg
+[16]: https://dosenkiwi.at/bahn_images/Building/IMG_3525.jpg
