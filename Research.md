@@ -35,6 +35,8 @@ Some of the tracks and the power transformer to connect the tracks to the power 
 
 ![power transformer left and some straight tracks on the right][13]
 
+Of course we also had to find a name for the project. We started simply with „Ziegeleibahn“ but we wanted something more internationally understandable and short enough to fit into a handy twitter handle. The first idea that found acceptance was Train Operation Center. The C3 congresses are handled by various operation centers like the NOC (Network Operation Center), the POC (Phone Operation Center) or BOC (Bar Operation Center). In this tradition we decided to name our project Train Operation Center and chose the Twitter handel @c3troc.
+
 
 
 [1]: http://www.miniatur-wunderland.com/
@@ -53,3 +55,4 @@ Some of the tracks and the power transformer to connect the tracks to the power 
 [14]: https://dosenkiwi.at/bahn_images/Building/IMG_3497.jpg
 [15]: https://dosenkiwi.at/bahn_images/Building/IMG_3498.jpg
 [16]: https://dosenkiwi.at/bahn_images/Building/IMG_3525.jpg
+[17]: https://twitter.com/c3troc
