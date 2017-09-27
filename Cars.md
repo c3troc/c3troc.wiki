@@ -46,9 +46,9 @@ The ball pit car was already sent on its way to Christmas a few days before Chri
 
 The evening of the 25th December I spent colouring the dome instructions and painting the signs for the bar waggon. Several versions of each sign had to be drawn to get it good enough.
 
-![dome building instructions with blue, red and yellow pen][17]
-![model sign in front of a picture of the original sign][18]
-![several versions of the bar waggon signs][19]
+![dome building instructions with blue, red and yellow pen][18]
+![model sign in front of a picture of the original sign][19]
+![several versions of the bar waggon signs][20]
 
 
 [1]: https://dosenkiwi.at/bahn_images/Building/IMG_3418.jpg
