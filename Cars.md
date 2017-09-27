@@ -4,10 +4,13 @@ The cars are based on this model by Piko: G 2er Set Rungenwagen D&RGW (no longer
 ![the Piko cars still wrapped][4]
 ![Piko box opened][5]
 
+For the floor and the front plates of the car my father and a friend of his made some metal parts out of stainless steel. The edges were coloured with black acrylic color to achieve a look similar to the original. The floor is covered with adhesive foil resembling a chequer plate as in the original car (sadly the scale is not correct here). 
+
+![metal parts before assembly lying on green carpet][8]
+
 For the upper part of the cars we built a construction based on welding rods that were cut into the right size, bent (for the roof part) and then connected with hot glue. This solution is not very elegant but fortunately the red roof construction hides it when the cars are fully assembled. 
 
 ![welding rods in different sizes][2]
-![metal parts before assembly lying on green carpet][8]
 ![car during assembly][9]
 
 The welding rods and plates at the front and back have been coloured with acrylic paint in RAL 6005 Moosgrün. 
@@ -15,14 +18,31 @@ The welding rods and plates at the front and back have been coloured with acryli
 ![acrylic paint can, bird's eye view][6]
 ![acrylic paint can, RAL 6005 Moosgrün][7]
 
-The fence was built of little rods that are normally used for holding ice. But you can also by them in bulk for projects like this.
+The red roof construction is made out of a pizza cardboard box, red adhesive foil and the golden side of a rescue blanket.
+
+![pizza cardboard box glued and held in place][12]
+
+The fence was built of little rods that are normally used for holding ice. But you can also buy them in bulk for projects like this. Those were simply cut in the right dimensions and glued to carton.
 
 ![ice rods in different colours][1]
 ![ice rods assembled as fence][10]
 
-For the ball pit I even thought about using bubble gum as balls as the wooden pearls turned out to be very expensive.
+The inner part of the ball pit is covered with blue fabric. The search for the right material for the ball bit balls was endless. I visited several online shops but found it very difficult to judge the size and material of the pearls without seeing and touching them. So I also visited two pearl shops in Vienna just to find out that the wooden pearls that would have been the perfect match were very expensive and not available in all the colours we needed. For some time we even thought about using bubble gum.
+
+![pearls are available in all shapes, sizes, colours and materials][13]
+
+From a friend I got a small selection of pearls that is now used as the bed of the ball pit. They are then covered with some wooden pearls that provide the right colour for the ball pit.
+
+The ball pit illumination consists of some [Adafruit Neopixels][14] connected to a [Adafruit Gemma Arduino][15] that we had already in place from a previous project. The pixels are programmed with a simple rainbow sketch.
 
 ![building the illumination for the cars][11]
+
+The curtains for both cars were provided by my sister. They are held to the corner rods with some wire and pearl flowers. 
+
+The ball pit car was already sent on its way to Christmas a few days before Christmas while I was still working hard on getting the bar waggon ready. 
+
+
+
 
 [1]: https://dosenkiwi.at/bahn_images/Building/IMG_3418.jpg
 [2]: https://dosenkiwi.at/bahn_images/Building/IMG_3435.jpg
@@ -35,3 +55,7 @@ For the ball pit I even thought about using bubble gum as balls as the wooden pe
 [9]: https://dosenkiwi.at/bahn_images/Building/IMG_3502.jpg
 [10]: https://dosenkiwi.at/bahn_images/Building/IMG_3504.jpg
 [11]: https://dosenkiwi.at/bahn_images/IMG_8982.jpg
+[12]: https://dosenkiwi.at/bahn_images/Building/IMG_3521.jpg
+[13]: https://dosenkiwi.at/bahn_images/Building/Perlencollage.jpg
+[14]: https://www.adafruit.com/product/1260
+[15]: https://www.adafruit.com/product/1222
