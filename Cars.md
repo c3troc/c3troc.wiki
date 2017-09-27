@@ -39,9 +39,16 @@ The ball pit illumination consists of some [Adafruit Neopixels][14] connected to
 
 The curtains for both cars were provided by my sister. They are held to the corner rods with some wire and pearl flowers. 
 
-The ball pit car was already sent on its way to Christmas a few days before Christmas while I was still working hard on getting the bar waggon ready. 
+The ball pit car was already sent on its way to Christmas a few days before Christmas while I was still working hard on getting the bar waggon ready. The bar in the middle of the waggon and the benches at the front and back are made from small wood pieces that I bought at the building supplies store and cut in matching pieces with a saw. When buying the red adhesive foil for the roof I also acquired some green sleaze to put on the banks and the bar area table. The bar area is also covered with fabric on all sides to hide the interior. 
 
+![wooden parts of the bar area glued and held in place][16]
+![bar waggon put together][17]
 
+The evening of the 25th December I spent colouring the dome instructions and painting the signs for the bar waggon. Several versions of each sign had to be drawn to get it good enough.
+
+![dome building instructions with blue, red and yellow pen][17]
+![model sign in front of a picture of the original sign][18]
+![several versions of the bar waggon signs][19]
 
 
 [1]: https://dosenkiwi.at/bahn_images/Building/IMG_3418.jpg
@@ -59,3 +66,8 @@ The ball pit car was already sent on its way to Christmas a few days before Chri
 [13]: https://dosenkiwi.at/bahn_images/Building/Perlencollage.jpg
 [14]: https://www.adafruit.com/product/1260
 [15]: https://www.adafruit.com/product/1222
+[16]: https://dosenkiwi.at/bahn_images/Building/IMG_3523.jpg
+[17]: https://dosenkiwi.at/bahn_images/Building/IMG_3530.jpg
+[18]: https://dosenkiwi.at/bahn_images/Building/IMG_3545.jpg
+[19]: https://dosenkiwi.at/bahn_images/Building/IMG_3546.jpg
+[20]: https://dosenkiwi.at/bahn_images/Building/IMG_3730.jpg
