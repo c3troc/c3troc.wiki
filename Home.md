@@ -10,6 +10,8 @@ Documentation of the model train project c3troc
 
 [33C3][6]
 
+[Candy machine][8]
+
 [SHA][7]
 
 ![c3troc Installation at 33C3][1]
@@ -21,3 +23,4 @@ Documentation of the model train project c3troc
 [5]: https://github.com/c3troc/c3troc/wiki/Cars
 [6]: https://github.com/c3troc/c3troc/wiki/33C3
 [7]: https://github.com/c3troc/c3troc/wiki/SHA-2017
+[8]: https://github.com/c3troc/c3troc/wiki/Candy-machine
