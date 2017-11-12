@@ -33,7 +33,7 @@ The inner part of the ball pit is covered with blue fabric. The search for the r
 
 From a friend I got a small selection of pearls that is now used as the bed of the ball pit. They are then covered with some wooden pearls that provide the right colour for the ball pit.
 
-The ball pit illumination consists of some [Adafruit Neopixels][14] connected to a [Adafruit Gemma Arduino][15] that we had already in place from a previous project. The pixels are programmed with a simple rainbow sketch.
+The ball pit illumination consists of some [Adafruit Neopixels][14] connected to a [Adafruit Gemma Arduino][15] that we had already in place from a previous project. The pixels are programmed with a simple rainbow sketch. The installation itself is held in place on the ballpit car with winple cable ties. Obviously the colourful appearance in the range of 400-700nm is best seen at nighttime.
 
 ![building the illumination for the cars][11]
 
