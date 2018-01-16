@@ -16,6 +16,12 @@ Special thanks to all the people who helped to make this possible!
 
 * [Skoops][8] (GTFS)
 
+* xro for letting the ducks out and illumination of the Fairydust @ 34C3
+
+* Luto, who orders food and donated a train shaped „Stanze“
+
+* Astra and the c3noc who provided fiber to the model train via Datenklo @ 34C3
+
 
 [1]: https://dosenkiwi.at/bahn_images/34C3/Knall.png
 [2]: https://twitter.com/Columbia19
