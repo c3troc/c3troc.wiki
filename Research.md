@@ -1,6 +1,6 @@
 At the beginning a lot of research had to be done. Columbia visited [Miniatur Wunderland][1] in Hamburg during 32C3, this was a great inspiration. At Miniatur Wunderland the H0 scale (and some H0e) is used and as you can learn during the behind the scenes tour (which is recommended very much!), the building of the decoration is quite complicated because everything is so small. In the 1:87 scale (H0), the original fairy dust (6,4m high) would be around 8cm in the model version. Visiting some websites, shops and the [model fair in Vienna][2] we even found [a model version of a field train][3] that resembled the original in Mildenberg. But as we wanted to build all the decoration on the train ourselves we decided the train would have to be big. 
 
-At the model fair we also found a car that would have been a perfect match for our project. Only problem was the couldn't guarantee delivery even before Christmas. The car had a Lego plate as a base and you could you own structure on it. I'm still sad we couldn't use this.
+At the model fair we also found a car that would have been a perfect match for our project. Only problem was they couldn't guarantee delivery even before Christmas. The car had a Lego plate as a base and you could you own structure on it. I'm still sad we couldn't use this.
 
 ![Bausteinwagen, catalog page by Maerklin][4]
 
